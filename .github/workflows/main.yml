@@ -1,0 +1,15 @@
+name: muki
+on:
+
+  push:
+    branches:
+      - main
+
+jobs:
+  hert:
+    runs-on: self-hosted
+    steps:
+      - uses: actions/checkout@v4
+      - name: cek
+        continue-on-error: true
+        run: nproc
